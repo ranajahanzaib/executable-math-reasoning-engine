@@ -1,0 +1,21 @@
+[workspace]
+members = ["crates/math-engine", "services/rust-api"]
+resolver = "2"
+
+[workspace.dependencies]
+num-bigint = { version = "*", features = ["serde"] }
+num-integer = "*"
+num-traits = "*"
+serde = { version = "*", features = ["derive"] }
+serde_json = "*"
+sha2 = "*"
+thiserror = "*"
+axum = "*"
+tokio = { version = "*", features = ["macros", "rt-multi-thread", "net"] }
+tower-http = { version = "*", features = ["cors", "limit", "trace"] }
+
+[profile.dev]
+incremental = false
+
+[profile.test]
+incremental = false
