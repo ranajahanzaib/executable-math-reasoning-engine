@@ -1,0 +1,11 @@
+services:
+  math-engine:
+    build:
+      context: .
+      dockerfile: services/rust-api/Dockerfile
+    ports: ["8081:8081"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8081/ready"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
