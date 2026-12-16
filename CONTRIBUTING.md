@@ -1,46 +1,29 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions are welcome. For substantial changes, open an issue to discuss the proposed approach before implementation.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Install the stable Rust toolchain, Go 1.25 or later, Python 3.11 or later, Node.js 22 or later, pnpm, and uv. Then clone the repository and install its dependencies:
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```bash
+git clone https://github.com/ranajahanzaib/executable-math-reasoning-engine.git
+cd executable-math-reasoning-engine
+make setup
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+`make setup` installs the locked JavaScript, Rust, Go and base Python dependencies. Optional data tooling is available with `make data-install`. Dataset ingestion is not required for development or CI.
 
-   ```bash
-   git checkout -b feature-name
-   ```
+## Checks
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+Run the same checks used by continuous integration before submitting a change:
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+```bash
+make test lint build
+```
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
+Add or update tests for behavior changes. Do not commit generated build output, credentials, or downloaded datasets.
 
-6. **Push Changes**: Push your changes to your fork:
+## Pull requests
 
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Open a pull request with a concise description, relevant issue link, validation results, and any compatibility impact. A pull request may be revised or declined after review.

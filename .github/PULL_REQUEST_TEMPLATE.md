@@ -1,10 +1,16 @@
-Fixes #<issue_number_goes_here>
+## Description
 
-> It's a good idea to open an issue first for discussion.
+Describe the change and the problem it addresses.
 
-**Description**
-A brief summary of what this PR does and why.
+## Related issue
 
-- [ ] Tests pass
-- [ ] README updated if needed
-- [ ] No breaking changes (or described below)
+<!-- Add an issue number or remove this section. -->
+
+## Validation
+
+- [ ] Relevant tests and checks pass
+- [ ] Documentation is updated where needed
+
+## Compatibility
+
+<!-- Note user-visible or breaking changes, or write "No compatibility impact." -->
