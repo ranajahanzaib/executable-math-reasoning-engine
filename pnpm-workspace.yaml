@@ -1,0 +1,10 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+overrides:
+  fflate: "^0.7.5"
+  ws: "^8.23.0"
+
+allowBuilds:
+  workerd: true
